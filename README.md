@@ -1,3 +1,5 @@
+[![Sai Bhanu’s portfolio homepage, with his portrait and introduction](./assets/portfolio-preview.png)](https://ysaibhanu99.github.io/Ysaibhanu99/)
+
 <h1 align="center">Hey, I'm Sai Bhanu 👋</h1>
 
 <p align="center">
